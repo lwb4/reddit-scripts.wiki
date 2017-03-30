@@ -1,1 +1,1 @@
-Welcome to the reddit-scripts wiki!
+Check out https://reddit.com/r/redditscripting for the most recent updates! I'm /u/chalcidfly, send me a message!
